@@ -1,5 +1,17 @@
 [
   {
+    "id": "2611.19942",
+    "version": "v1",
+    "updated": "2026-11-15",
+    "title": "How ready is the United States commercial building stock for artificial intelligence? A national estimate from energy codes and survey data",
+    "authors": [
+      "Wooyoung Jung"
+    ],
+    "published": "2026-11-15",
+    "journalDoi": "",
+    "stated": "2026-011"
+  },
+  {
     "id": "2611.10886",
     "version": "v1",
     "updated": "2026-11-07",
@@ -13,51 +25,51 @@
   },
   {
     "id": "2610.09937",
-    "version": "v1",
-    "updated": "2026-10-07",
+    "version": "v2",
+    "updated": "2026-11-24",
     "title": "Where Can a Decision Model Diagnose HVAC Faults? Reasoning Demand, Physical Representation, and Robustness Under Shift",
     "authors": [
       "Wooyoung Jung"
     ],
     "published": "2026-10-07",
     "journalDoi": "",
-    "stated": ""
+    "stated": "2026-009"
   },
   {
     "id": "2610.09119",
-    "version": "v1",
-    "updated": "2026-10-06",
+    "version": "v2",
+    "updated": "2026-11-10",
     "title": "Which Buildings Are Artificial Intelligence-Ready? A Measurement-Based Assessment Framework for AI Question Answering and Actuation",
     "authors": [
       "Wooyoung Jung"
     ],
     "published": "2026-10-06",
     "journalDoi": "",
-    "stated": ""
+    "stated": "2026-008"
   },
   {
     "id": "2610.00224",
-    "version": "v1",
-    "updated": "2026-09-22",
+    "version": "v2",
+    "updated": "2026-11-13",
     "title": "Build2SPARQL: A Large-Scale Text-to-SPARQL Benchmark Dataset for Building Knowledge Graph Querying",
     "authors": [
       "Wooyoung Jung"
     ],
     "published": "2026-09-22",
     "journalDoi": "",
-    "stated": ""
+    "stated": "2026-007"
   },
   {
     "id": "2610.00073",
-    "version": "v1",
-    "updated": "2026-09-04",
+    "version": "v2",
+    "updated": "2026-11-13",
     "title": "A Comprehensive Evaluation Framework for Conversational Home Energy Management Systems",
     "authors": [
       "Wooyoung Jung"
     ],
     "published": "2026-09-04",
     "journalDoi": "",
-    "stated": ""
+    "stated": "2026-006"
   },
   {
     "id": "2610.00038",
@@ -73,20 +85,20 @@
   },
   {
     "id": "2609.02729",
-    "version": "v2",
-    "updated": "2026-09-25",
+    "version": "v3",
+    "updated": "2026-11-24",
     "title": "BuildOcc: A Large Language Model Occupant Agent Platform for Building Energy Research",
     "authors": [
       "Wooyoung Jung"
     ],
     "published": "2026-09-02",
     "journalDoi": "10.1016/j.softx.2026.103068",
-    "stated": ""
+    "stated": "2026-004"
   },
   {
     "id": "2609.02719",
-    "version": "v2",
-    "updated": "2026-09-03",
+    "version": "v3",
+    "updated": "2026-11-11",
     "title": "Large Language Model-Driven Context-Aware Eco-Feedback Generation and Evaluation",
     "authors": [
       "Wooyoung Jung",
@@ -94,7 +106,7 @@
     ],
     "published": "2026-09-02",
     "journalDoi": "10.1016/j.enbuild.2026.118038",
-    "stated": ""
+    "stated": "2026-003"
   },
   {
     "id": "2602.16140",
