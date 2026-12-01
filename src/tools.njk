@@ -1,0 +1,45 @@
+---
+layout: base.njk
+title: Tools
+description: >-
+  Web tools from the Human Building Synergy Laboratory at the University of
+  Arizona.
+---
+{% from "icons.njk" import icon %}
+
+<section class="pageHero wrap">
+  <p class="label">Tools</p>
+  <h1>Built in the lab. <span class="c-gold">Opening soon.</span></h1>
+  <p class="lede">{{ tools.intro }}</p>
+</section>
+
+<section class="band band--tight wrap">
+  {%- if tools.items.length %}
+  <div class="release">
+    {%- for t in tools.items %}
+    <article>
+      <div class="release__id">
+        <span class="release__name c-ai">{{ t.name }}</span>
+        {% if not t.url %}<span class="release__yr">To be announced</span>{% endif %}
+      </div>
+      <div>
+        {% if t.full %}<h3>{{ t.full }}</h3>{% endif %}
+        {% if t.description %}<p class="release__desc">{{ t.description }}</p>{% endif %}
+        {% if t.audience %}<p class="release__desc">For {{ t.audience }}.</p>{% endif %}
+        {% if t.url %}<div class="btnRow"><a class="btn" href="{{ t.url }}" target="_blank" rel="noopener">Open {{ t.name }} {{ icon("external") }}</a></div>{% endif %}
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <div class="card" style="border:1px solid var(--hairline)">
+    <p class="card__head c-ai">Coming</p>
+    <h2>To be announced</h2>
+    <p class="lede" style="margin-top:.6rem">We are preparing the first tools. They will be listed here when they open.</p>
+  </div>
+  {%- endif %}
+
+  <div class="btnRow">
+    <a class="btn btn--quiet" href="/publications/">Released code and data {{ icon("arrow-right") }}</a>
+  </div>
+</section>

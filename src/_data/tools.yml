@@ -1,0 +1,17 @@
+# The Tools page: web tools people can open in a browser.
+# Code and data releases are on the Contributions page, not here.
+#
+# With no entries, the page says "To be announced". To announce a tool, replace
+# `items: []` with a list. Without a `url`, a tool shows "To be announced".
+#
+# items:
+#   - name: Short name
+#     full: What it is, in a few words
+#     description: One or two sentences.
+#     audience: Who it is for
+#     url: https://hubslab-software.engr.arizona.edu/...
+
+intro: >-
+  Web tools from the lab that you can use in a browser.
+
+items: []

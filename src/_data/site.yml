@@ -137,6 +137,7 @@ nav:
   - { text: People,        url: /people/ }
   - { text: Research,      url: /research/ }
   - { text: Contributions, url: /publications/ }
+  - { text: Tools,         url: /tools/ }
   - { text: Facility,      url: /facility/ }
   - { text: Teaching,      url: /teaching/ }
   - { text: News,          url: /news/ }
